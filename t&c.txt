@@ -1,0 +1,75 @@
+1. Acceptance of Terms
+
+By utilizing the Bot, you agree to comply with these Terms & Conditions as well as Discord’s Terms of Service and Community Guidelines.
+
+2. Service Description
+
+Zygote Bot provides both:
+
+Administrative functionality: Moderation features such as kick, ban, mute, purge, and related tools.
+
+Engagement features: Entertainment commands, GIF-based interactions, and playful utilities.
+
+The Bot is provided as-is without any guarantees regarding availability, uptime, or reliability.
+
+3. Permissions and Data Usage
+
+The Bot requires certain permissions (e.g., Manage Messages, Kick Members, Ban Members) to operate effectively.
+
+By inviting the Bot, you grant these permissions knowingly.
+
+Zygote Bot may log limited data, including command usage and moderation actions, strictly for operational and security purposes.
+
+The Bot does not collect, store, or sell personal user data outside of Discord’s platform.
+
+4. User Responsibilities
+
+Server owners and administrators are responsible for configuring who may access Zygote’s commands.
+
+Users must not exploit, spam, or misuse the Bot in any way.
+
+The Bot may not be used to facilitate harassment, discriminatory behavior, hate speech, or any activity that violates Discord’s rules.
+
+5. Restricted Commands
+
+Certain commands are restricted to administrators or members with explicit server permissions. These include, but are not limited to:
+
+/kick
+
+/ban
+
+/purge
+
+/nuke
+
+Other moderation or server-impacting commands.
+
+6. Security and Abuse Prevention
+
+Zygote Bot includes safeguards to prevent exploitation and abuse.
+
+Any attempt to manipulate, clone, reverse-engineer, or compromise the Bot’s code or infrastructure will result in immediate blacklisting and potential reporting to Discord Trust & Safety.
+
+7. Liability
+
+The developer(s) of Zygote Bot shall not be held liable for damages, losses, or unintended outcomes arising from the use or misuse of the Bot.
+
+All responsibility for server moderation actions carried out through Zygote rests with the server administrators.
+
+8. Updates and Modifications
+
+The Bot may be updated at any time, including the addition, modification, or removal of features.
+
+These Terms & Conditions may also be updated periodically. Continued use of the Bot constitutes acceptance of such updates.
+
+9. Termination of Service
+
+The developer reserves the right to withdraw Zygote Bot from any server at their discretion, without prior notice.
+
+Violation of these Terms may result in denial of service or blacklisting from future access.
+
+10. Contact Information
+
+For inquiries, support, or issues regarding Zygote Bot, please contact:
+👤 Developer/Owner: [mix2.5]
+📧 Email: [brokenmindmix@gmail.com]

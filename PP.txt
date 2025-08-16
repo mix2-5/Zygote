@@ -1,0 +1,67 @@
+1. Information Collection
+
+Zygote Bot may collect limited information to function correctly and securely:
+
+Command usage data: Logs of commands executed (e.g., /kick, /8ball) to maintain functionality, cooldowns, and analytics.
+
+Moderation logs: Details of administrative actions (e.g., kick, ban, purge) for operational purposes.
+
+Server and channel identifiers: To track which servers the Bot is active in and apply correct permissions.
+
+Important: Zygote Bot does not collect personal messages, passwords, or sensitive user data.
+
+2. Data Usage
+
+Collected information is used for the following purposes:
+
+To ensure the Bot functions properly and reliably.
+
+To maintain moderation and security features.
+
+To track command statistics for improving the Bot.
+
+To troubleshoot errors or bugs and provide updates.
+
+3. Data Sharing
+
+Zygote Bot does not sell, rent, or share your personal data with third parties.
+
+Logs and analytics may be stored securely but are used solely by the Bot developers for maintenance and improvements.
+
+Data may be shared with Discord only if required by law or for safety/security concerns.
+
+4. Data Retention
+
+Logs of command usage and moderation actions are stored for a limited time to support operational features and analytics.
+
+The Bot automatically deletes unnecessary data to maintain privacy.
+
+5. User Rights
+
+You may request information about the data collected by contacting the Bot developer.
+
+You may request deletion of your data, subject to operational limitations (e.g., moderation logs necessary for server integrity).
+
+6. Security
+
+Zygote Bot implements industry-standard security practices to protect data from unauthorized access, loss, or misuse.
+
+While every effort is made to safeguard data, no system can be completely secure.
+
+7. Third-Party Services
+
+The Bot may utilize external APIs (e.g., GIF providers) to provide entertainment or utility features.
+
+These third-party services may collect data according to their own privacy policies. Users are encouraged to review these policies individually.
+
+8. Updates to Privacy Policy
+
+This Privacy Policy may be updated periodically.
+
+Continued use of Zygote Bot constitutes acceptance of the updated policy.
+
+9. Contact Information
+
+For questions, concerns, or requests regarding privacy and data, contact:
+👤 Developer/Owner: [mix2.5]
+📧 Email: [brokenmindmix@gmail.com]
